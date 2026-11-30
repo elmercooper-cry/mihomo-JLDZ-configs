@@ -1,0 +1,44 @@
+name: Convert Mihomo Rules
+
+on:
+  push:
+    paths:
+      - 'rules/**.list'          # 只有规则文件变化才触发
+      - 'scripts/convert_mihomo.py'
+  workflow_dispatch:             # 允许手动触发
+
+jobs:
+  convert:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write            # 需要写权限才能提交
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Convert rules
+        run: |
+          mkdir -p generated
+          # 转换所有 rules/ 下的 .list 文件
+          for file in rules/*.list; do
+            if [ -f "$file" ]; then
+              prefix=$(basename "$file" .list)
+              python scripts/convert_mihomo.py "$file" "$prefix" "sensitive"
+            fi
+          done
+
+      - name: Commit and push if changed
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "chore: auto update generated rules"
+          file_pattern: generated/*
+          commit_user_name: github-actions[bot]
+          commit_user_email: github-actions[bot]@users.noreply.github.com
