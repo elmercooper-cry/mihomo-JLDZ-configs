@@ -33,6 +33,7 @@ DOMAIN-SUFFIX,2049project.org
 DOMAIN-SUFFIX,beijingspring.com
 DOMAIN-SUFFIX,bitterwinter.org
 DOMAIN-SUFFIX,cdt.media
+DOMAIN-SUFFIX,chinaaction.org
 DOMAIN-SUFFIX,chinafile.com
 DOMAIN-SUFFIX,chinadigitaltimes.net
 DOMAIN-SUFFIX,chinadissent.net
@@ -98,6 +99,8 @@ DOMAIN-SUFFIX,2049bbs.xyz
 DOMAIN-SUFFIX,beitian.me
 DOMAIN-SUFFIX,civicorderism.com
 DOMAIN-SUFFIX,xys.org
+DOMAIN-SUFFIX,ccporg.org
+DOMAIN-SUFFIX,bumingbai.net
 
 
 # 分裂或独立势力 (Separatist/Independence Movements)
@@ -326,6 +329,7 @@ DOMAIN-SUFFIX,bloodandhonourworldwide.co.uk
 DOMAIN-SUFFIX,hanminzu.com
 DOMAIN-SUFFIX,hnh.cc
 DOMAIN-SUFFIX,jujuewang.top
+DOMAIN-SUFFIX,xinfajia.net
 
 # 安那其或类似思潮 (Anarchist/Similar Ideologies)
 DOMAIN-KEYWORD,anarchist
@@ -342,6 +346,7 @@ DOMAIN-SUFFIX,anarchistlibraries.net
 DOMAIN-SUFFIX,anarchiststudies.org
 DOMAIN-SUFFIX,polcompballanarchy.miraheze.org
 DOMAIN-SUFFIX,polcompball-anarchy.miraheze.org
+DOMAIN-SUFFIX,primwiki.net
 DOMAIN-SUFFIX,zhpolandball.miraheze.org
 DOMAIN-SUFFIX,crimethinc.com
 DOMAIN-SUFFIX,iyouport.com
@@ -367,9 +372,11 @@ DOMAIN-SUFFIX,greatfire.org
 DOMAIN-SUFFIX,freeweibo.com
 DOMAIN-SUFFIX,freezhihu.org
 DOMAIN-SUFFIX,freewechat.com
+DOMAIN-SUFFIX,flashdrivesforfreedom.org
 DOMAIN-SUFFIX,edoors.com
 DOMAIN-SUFFIX,lantern.io
 DOMAIN-SUFFIX,interseclab.org
+DOMAIN-SUFFIX,privacyguides.org
 DOMAIN-SUFFIX,torproject.org
 DOMAIN-SUFFIX,ultrasurf.us
 DOMAIN-SUFFIX,citizenlab.ca
@@ -382,6 +389,7 @@ DOMAIN-SUFFIX,rsf.org
 DOMAIN-SUFFIX,netvigator.com
 DOMAIN-SUFFIX,onionshare.org
 DOMAIN-SUFFIX,bridges.torproject.org
+DOMAIN-SUFFIX,netaskari.substack.com
 
 # 外国政府 / 议会 / 对华及国家安全相关机构
 # 台湾官方体系整体覆盖；其他国家仅覆盖议会或明确涉华/安全机构
