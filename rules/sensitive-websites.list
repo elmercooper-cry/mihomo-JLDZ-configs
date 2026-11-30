@@ -1,4 +1,4 @@
-# 人权组织 (Human Rights Organizations)
+
 DOMAIN-SUFFIX,amnesty.org
 DOMAIN-SUFFIX,chinaaid.org
 DOMAIN-SUFFIX,freedomhouse.org
@@ -15,7 +15,7 @@ DOMAIN-SUFFIX,gijn.org
 DOMAIN-SUFFIX,cecc.gov
 DOMAIN-SUFFIX,weiquanwang.org
 
-# 海外反华反共组织 (Overseas Anti-China and Anti-CCP Organizations)
+
 DOMAIN-KEYWORD,2047
 DOMAIN-KEYWORD,8964
 DOMAIN-KEYWORD,89-64
@@ -59,7 +59,7 @@ DOMAIN-SUFFIX,64memo.com
 DOMAIN-SUFFIX,8964museum.org
 DOMAIN-SUFFIX,propagandascope.org
 
-# 国内神殖反
+
 DOMAIN-KEYWORD,chonglang
 DOMAIN-KEYWORD,pincong
 DOMAIN-KEYWORD,zhina
@@ -103,7 +103,7 @@ DOMAIN-SUFFIX,ccporg.org
 DOMAIN-SUFFIX,bumingbai.net
 
 
-# 分裂或独立势力 (Separatist/Independence Movements)
+
 DOMAIN-KEYWORD,dalailama
 DOMAIN-KEYWORD,tibet
 DOMAIN-KEYWORD,freetibet
@@ -122,7 +122,7 @@ DOMAIN-SUFFIX,worlduyghurcongress.org
 DOMAIN-SUFFIX,xizang-zhiye.org
 DOMAIN-SUFFIX,taiwannews.com.tw
 
-# 法轮功 (Falun Gong)
+
 DOMAIN-KEYWORD,falundafa
 DOMAIN-KEYWORD,falungong
 DOMAIN-SUFFIX,chenpokongvip.com
@@ -153,7 +153,7 @@ DOMAIN-SUFFIX,zhuichaguoji.org
 DOMAIN-SUFFIX,visiontimes.com
 DOMAIN-SUFFIX,visiontimes.org
 
-# 其它宗教 (Other Religions)
+
 DOMAIN-SUFFIX,almightychr.wordpress.com
 DOMAIN-SUFFIX,christianitytoday.com
 DOMAIN-SUFFIX,christianstudy.com
@@ -163,7 +163,7 @@ DOMAIN-SUFFIX,efcc.org
 DOMAIN-SUFFIX,zionchurch.org
 DOMAIN-SUFFIX,ziondaily.com
 
-# 有反华内容的主流媒体 (Mainstream Media with Anti-China Content)
+
 DOMAIN-SUFFIX,abc.net.au
 DOMAIN-SUFFIX,bbc.com
 DOMAIN-SUFFIX,bbc.co.uk
@@ -183,7 +183,7 @@ DOMAIN-SUFFIX,nyt.com
 DOMAIN-SUFFIX,nytimes.com
 DOMAIN-SUFFIX,independent.co.uk
 
-# 反华反共港台新马媒体
+
 DOMAIN-SUFFIX,immediahk.net
 DOMAIN-SUFFIX,cna.com
 DOMAIN-SUFFIX,cna.com.tw
@@ -208,7 +208,7 @@ DOMAIN-SUFFIX,viad.com.tw
 DOMAIN-SUFFIX,yam.com
 DOMAIN-SUFFIX,ydn.com.tw
 
-# 反华非大众媒体 (Non-mainstream Anti-China Media)
+
 DOMAIN-SUFFIX,aboluowang.com
 DOMAIN-SUFFIX,bannedbook.org
 DOMAIN-SUFFIX,botanwang.com
@@ -225,7 +225,7 @@ DOMAIN-SUFFIX,oneplusnews.net
 DOMAIN-SUFFIX,secretchina.com
 DOMAIN-SUFFIX,project-syndicate.org
 
-# 极端左派 (Radical Left)
+
 DOMAIN-KEYWORD,marxist
 DOMAIN-KEYWORD,bolshevik
 DOMAIN-KEYWORD,trotsky
@@ -288,7 +288,7 @@ DOMAIN-SUFFIX,isreview.org
 DOMAIN-SUFFIX,szhgh.com
 DOMAIN-SUFFIX,66833.com
 
-# 极端白左 (Radical Social Justice/Woke)
+
 DOMAIN-SUFFIX,everydayfeminism.com
 DOMAIN-SUFFIX,extinctionrebellion.uk
 DOMAIN-SUFFIX,feministfrequency.com
@@ -297,7 +297,7 @@ DOMAIN-SUFFIX,thatsgenderdysphoria.fyi
 DOMAIN-SUFFIX,diversityinc.com
 DOMAIN-SUFFIX,sweetbabyinc.com
 
-# 自由/进步主义 (Liberalism)
+
 DOMAIN-SUFFIX,dissentmagazine.org
 DOMAIN-SUFFIX,dispropaganda-blog.blogspot.com
 DOMAIN-SUFFIX,libertarianism.org
@@ -306,7 +306,7 @@ DOMAIN-SUFFIX,cato.org
 DOMAIN-SUFFIX,lp.org
 DOMAIN-SUFFIX,thenation.com
 
-# 极端右派 (Radical Right)
+
 DOMAIN-SUFFIX,americanfreepress.net
 DOMAIN-SUFFIX,americanfreepress.us
 DOMAIN-SUFFIX,theblaze.com
@@ -331,7 +331,7 @@ DOMAIN-SUFFIX,hnh.cc
 DOMAIN-SUFFIX,jujuewang.top
 DOMAIN-SUFFIX,xinfajia.net
 
-# 安那其或类似思潮 (Anarchist/Similar Ideologies)
+
 DOMAIN-KEYWORD,anarchist
 DOMAIN-KEYWORD,anarchychina
 DOMAIN-KEYWORD,chinaanarchism
@@ -363,7 +363,7 @@ DOMAIN-SUFFIX,riseup.net
 DOMAIN-SUFFIX,anarhija.org
 DOMAIN-SUFFIX,libcom.org
 
-# 信息自由和隐私 (Information Freedom and Privacy)
+
 DOMAIN-KEYWORD,wujieliulan
 DOMAIN-KEYWORD,psiphon
 DOMAIN-SUFFIX,breakgfw.com
@@ -392,54 +392,50 @@ DOMAIN-SUFFIX,onionshare.org
 DOMAIN-SUFFIX,bridges.torproject.org
 DOMAIN-SUFFIX,netaskari.substack.com
 
-# 外国政府 / 议会 / 对华及国家安全相关机构
-# 台湾官方体系整体覆盖；其他国家仅覆盖议会或明确涉华/安全机构
-
-# 台湾
 DOMAIN-SUFFIX,gov.tw
 DOMAIN-SUFFIX,ait.org.tw
 
-# 美国
+
 DOMAIN-SUFFIX,uscc.gov
 DOMAIN-SUFFIX,chinaselectcommittee.house.gov
 DOMAIN-SUFFIX,cia.gov
 DOMAIN-SUFFIX,nsa.gov
 DOMAIN-SUFFIX,dni.gov
 
-# 英国
+
 DOMAIN-SUFFIX,parliament.uk
 DOMAIN-SUFFIX,sis.gov.uk
 DOMAIN-SUFFIX,mi5.gov.uk
 DOMAIN-SUFFIX,gchq.gov.uk
 
-# 加拿大
+
 DOMAIN-SUFFIX,parl.ca
 DOMAIN-SUFFIX,csis-scrs.canada.ca
 DOMAIN-SUFFIX,cse-cst.gc.ca
 
-# 澳大利亚
+
 DOMAIN-SUFFIX,aph.gov.au
 DOMAIN-SUFFIX,asio.gov.au
 DOMAIN-SUFFIX,asis.gov.au
 DOMAIN-SUFFIX,asd.gov.au
 
-# 日本
+
 DOMAIN-SUFFIX,mofa.go.jp
 DOMAIN-SUFFIX,mod.go.jp
 DOMAIN-SUFFIX,nids.mod.go.jp
 DOMAIN-SUFFIX,shugiin.go.jp
 DOMAIN-SUFFIX,sangiin.go.jp
 
-# 印度
+
 DOMAIN-SUFFIX,mea.gov.in
 DOMAIN-SUFFIX,mod.gov.in
 DOMAIN-SUFFIX,loksabha.nic.in
 DOMAIN-SUFFIX,rajyasabha.nic.in
 
-# 欧洲议会
+
 DOMAIN-SUFFIX,europarl.europa.eu
 
-#敏感非主流社交网站(Alt-tech)
+
 DOMAIN-SUFFIX,ganjingworld.com
 DOMAIN-SUFFIX,gettr.com
 DOMAIN-SUFFIX,truthsocial.com
