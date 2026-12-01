@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Mihomo classical → Xray / Sing-box / Geosite / v2rayNG
+Mihomo classical → Xray / Sing-box / Geosite / v2rayNG / v2rayN
 """
 
 import re
@@ -36,7 +36,7 @@ def unique(seq):
     return [x for x in seq if not (x in seen or seen.add(x))]
 
 
-def convert(input_path: Path, output_dir: Path, prefix: str, outbound_tag: str = "sensitive"):
+def convert(input_path: Path, output_dir: Path, prefix: str, outbound_tag: str = "low-quality"):
     domain_suffix, domain_keyword, domain_full, domain_regex = [], [], [], []
     ip_cidr, ip_cidr6 = [], []
 
@@ -116,17 +116,21 @@ def convert(input_path: Path, output_dir: Path, prefix: str, outbound_tag: str =
     with open(output_dir / f"{prefix}_geosite.txt", "w", encoding="utf-8") as f:
         f.write("\n".join(geosite_lines) + "\n")
 
-    # ---------- v2rayNG ----------
-    v2rayng_lines = (
+    # ---------- v2ray（换行分隔） ----------
+    v2ray_lines = (
         [f"domain:{d}" for d in domain_suffix] +
         [f"keyword:{k}" for k in domain_keyword] +
         [f"full:{f}" for f in domain_full] +
         [f"regexp:{r}" for r in domain_regex]
     )
-    with open(output_dir / f"{prefix}_v2rayng.txt", "w", encoding="utf-8") as f:
-        f.write("\n".join(v2rayng_lines) + "\n")
+    with open(output_dir / f"{prefix}_v2ray.txt", "w", encoding="utf-8") as f:
+        f.write("\n".join(v2ray_lines) + "\n")
 
-    print(f"Converted {input_path.name} → {prefix}_*.json/txt")
+    # ---------- v2rayN（半角逗号分隔） ----------
+    with open(output_dir / f"{prefix}_v2rayn.txt", "w", encoding="utf-8") as f:
+        f.write(",".join(v2ray_lines) + "\n")
+
+    print(f"Converted {input_path.name} → {prefix}_xray.json / _singbox.json / _geosite.txt / _v2rayng.txt / _v2rayn.txt")
 
 
 if __name__ == "__main__":
@@ -136,7 +140,7 @@ if __name__ == "__main__":
 
     input_file = Path(sys.argv[1])
     prefix = sys.argv[2] if len(sys.argv) > 2 else input_file.stem
-    outbound = sys.argv[3] if len(sys.argv) > 3 else "sensitive"
+    outbound = sys.argv[3] if len(sys.argv) > 3 else "low-quality"
     output_dir = Path("generated")
 
     convert(input_file, output_dir, prefix, outbound)
